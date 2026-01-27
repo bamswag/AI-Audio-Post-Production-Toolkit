@@ -1,5 +1,6 @@
 import librosa
 import soundfile as sf
+import numpy as np
 
 def main():
     audio, sample_rate = librosa.load("input.wav", sr=None)
