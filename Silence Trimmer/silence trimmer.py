@@ -21,7 +21,9 @@ def trim_silence(input_file, output_file, silence_thresh=-40, min_silence_len=50
         return
 
     # Combine all chunks into one audio segment
-    output_audio = AudioSegment.empty()
+    output_audio = AudioSegment.empty(
+
+    )
 
     for chunk in chunks:
         output_audio += chunk
